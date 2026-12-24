@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # forever-infinity
 =======
 # Forever Circle — Friendship Universe
@@ -47,3 +48,6 @@ npm start
 ## Notes
 This starter uses browser `localStorage`; it does not yet have a database, login system or cloud photo uploads. Those can be added later with an API and database.
 >>>>>>> 46fa6a4 (first commit)
+=======
+# Infinity-Circle
+>>>>>>> a0fd9bcb43eff7f7c23542b75ddebf860d88da18
