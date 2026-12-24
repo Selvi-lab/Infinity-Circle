@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #08090d;
+  color: #f3eadb;
+  font-family: Arial, Helvetica, sans-serif;
+}
+::selection { background: #d7b56d; color: #08090d; }
+.gold-text {
+  background: linear-gradient(110deg, #f4dfaa 0%, #c49a50 48%, #f1d99c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.eyebrow { letter-spacing: .28em; text-transform: uppercase; color: #c7a969; font-size: .66rem; }
+.panel {
+  background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.018));
+  border: 1px solid rgba(215,181,109,.18);
+  box-shadow: 0 18px 70px rgba(0,0,0,.25);
+  backdrop-filter: blur(16px);
+}
+.film-grain:after {
+  content: ""; position: fixed; inset: 0; pointer-events: none; opacity: .045; z-index: 30;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
+}
+.hero-vignette { background: linear-gradient(90deg, rgba(8,9,13,.98) 0%, rgba(8,9,13,.83) 42%, rgba(8,9,13,.25) 100%), linear-gradient(0deg,#08090d 0%,transparent 35%); }
+.gold-line { height: 1px; background: linear-gradient(90deg, transparent, rgba(215,181,109,.65), transparent); }
+.float-slow { animation: float 7s ease-in-out infinite; }
+@keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-12px) } }
+@keyframes pulseGlow { 0%,100% { opacity:.35; transform:scale(.96) } 50% { opacity:.7; transform:scale(1.04) } }
+.glow-orb { animation: pulseGlow 8s ease-in-out infinite; }
+.reveal { animation: reveal .8s ease both; }
+@keyframes reveal { from { opacity:0; transform:translateY(18px) } to { opacity:1; transform:translateY(0) } }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid #d7b56d; outline-offset: 4px; }
